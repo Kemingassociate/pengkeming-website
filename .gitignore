@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Thumbnails
+._*
+
+# VSCode
+.vscode/
+
+# IDE
+.idea/
+
+# Node
+node_modules/
+
+# Deployment notes (local only)
+DEPLOY.md
+
+# zip files
+*.zip
